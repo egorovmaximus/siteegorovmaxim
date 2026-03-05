@@ -1,0 +1,2 @@
+:HL["/_next/static/chunks/f1106930c67116cc.css","style"]
+0:{"buildId":"6HN4dqr9nyREyeLLn0sL2","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
